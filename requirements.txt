@@ -1,0 +1,2 @@
+openai==3.54.0
+openai-codex==0.169.1

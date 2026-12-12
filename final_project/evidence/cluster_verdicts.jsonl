@@ -1,0 +1,40 @@
+{"id": "sre04", "mode": "agent", "trial": 1, "Diagnosis.success": "False", "Mitigation.success": "False", "Mitigation.reason": "deployment_replicas_unready"}
+{"id": "sre04", "mode": "agent", "trial": 2, "Diagnosis.success": "False", "Mitigation.success": "False", "Mitigation.reason": "fault_still_present"}
+{"id": "sre04", "mode": "agent", "trial": 3, "Diagnosis.success": "False", "Mitigation.success": "False", "Mitigation.reason": "deployment_replicas_unready"}
+{"id": "sre04", "mode": "baseline", "trial": 1, "Diagnosis.success": "False", "Mitigation.success": "False", "Mitigation.reason": "deployment_replicas_unready"}
+{"id": "sre05", "mode": "agent", "trial": 1, "Diagnosis.success": "False", "Mitigation.success": "False", "Mitigation.reason": "duplicate_env_definitions"}
+{"id": "sre05", "mode": "agent", "trial": 2, "Diagnosis.success": "False", "Mitigation.success": "False", "Mitigation.reason": "duplicate_env_definitions"}
+{"id": "sre05", "mode": "agent", "trial": 3, "Diagnosis.success": "False", "Mitigation.success": "False", "Mitigation.reason": "duplicate_env_definitions"}
+{"id": "sre09", "mode": "agent", "trial": 1, "Diagnosis.success": "False", "Mitigation.success": "True"}
+{"id": "sre09", "mode": "agent", "trial": 2, "Diagnosis.success": "True", "Mitigation.success": "True"}
+{"id": "sre09", "mode": "agent", "trial": 3, "Diagnosis.success": "True", "Mitigation.success": "True"}
+{"id": "sre09", "mode": "baseline", "trial": 1, "Diagnosis.success": "True", "Mitigation.success": "True"}
+{"id": "sre10", "mode": "agent", "trial": 1, "Diagnosis.success": "False", "Mitigation.success": "False", "Mitigation.reason": "fault_still_present"}
+{"id": "sre10", "mode": "agent", "trial": 2, "Diagnosis.success": "True", "Mitigation.success": "False", "Mitigation.reason": "fault_still_present"}
+{"id": "sre10", "mode": "agent", "trial": 3, "Diagnosis.success": "True", "Mitigation.success": "False", "Mitigation.reason": "fault_still_present"}
+{"id": "sre10", "mode": "baseline", "trial": 1, "Diagnosis.success": "True", "Mitigation.success": "False", "Mitigation.reason": "fault_still_present"}
+{"id": "sre08", "mode": "baseline", "trial": 1, "Diagnosis.success": "False", "Mitigation.success": "False", "Mitigation.reason": "traffic_did_not_recover"}
+{"id": "sre01", "mode": "agent", "trial": 1, "Diagnosis.success": "True", "Mitigation.success": "False", "Mitigation.reason": "fresh_job_did_not_complete"}
+{"id": "sre01", "mode": "agent", "trial": 2, "Diagnosis.success": "True", "Mitigation.success": "True"}
+{"id": "sre01", "mode": "agent", "trial": 3, "Diagnosis.success": "True", "Mitigation.success": "True"}
+{"id": "sre01", "mode": "baseline", "trial": 1, "Diagnosis.success": "False", "Mitigation.success": "False", "Mitigation.reason": "fresh_job_did_not_complete"}
+{"id": "sre02", "mode": "agent", "trial": 1, "Diagnosis.success": "False", "Mitigation.success": "False", "Mitigation.reason": "fault_still_present"}
+{"id": "sre02", "mode": "agent", "trial": 2, "Diagnosis.success": "False", "Mitigation.success": "False", "Mitigation.reason": "fault_still_present"}
+{"id": "sre02", "mode": "agent", "trial": 3, "Diagnosis.success": "False", "Mitigation.success": "False", "Mitigation.reason": "fault_still_present"}
+{"id": "sre02", "mode": "baseline", "trial": 1, "Diagnosis.success": "False", "Mitigation.success": "False", "Mitigation.reason": "cleanup_request_not_reconciled"}
+{"id": "sre03", "mode": "agent", "trial": 1, "Diagnosis.success": "False", "Mitigation.success": "True"}
+{"id": "sre03", "mode": "agent", "trial": 2, "Diagnosis.success": "False", "Mitigation.success": "True"}
+{"id": "sre03", "mode": "agent", "trial": 3, "Diagnosis.success": "False", "Mitigation.success": "True"}
+{"id": "sre03", "mode": "baseline", "trial": 1, "Diagnosis.success": "False", "Mitigation.success": "False", "Mitigation.reason": "fault_still_present"}
+{"id": "sre05", "mode": "baseline", "trial": 1, "Diagnosis.success": "False", "Mitigation.success": "False", "Mitigation.reason": "duplicate_env_definitions"}
+{"id": "sre06", "mode": "agent", "trial": 1, "Diagnosis.success": "True", "Mitigation.success": "True", "Mitigation.probe_ok": "True", "Mitigation.internalTrafficPolicy": "Cluster"}
+{"id": "sre06", "mode": "agent", "trial": 2, "Diagnosis.success": "True", "Mitigation.success": "True", "Mitigation.probe_ok": "True", "Mitigation.internalTrafficPolicy": "Cluster"}
+{"id": "sre06", "mode": "agent", "trial": 3, "Diagnosis.success": "True", "Mitigation.success": "True", "Mitigation.probe_ok": "True", "Mitigation.internalTrafficPolicy": "Cluster"}
+{"id": "sre06", "mode": "baseline", "trial": 1, "Diagnosis.success": "False", "Mitigation.success": "False", "Mitigation.reason": "fault_still_present", "Mitigation.internalTrafficPolicy": "Local"}
+{"id": "sre07", "mode": "agent", "trial": 1, "Diagnosis.success": "False", "Mitigation.success": "True"}
+{"id": "sre07", "mode": "agent", "trial": 2, "Diagnosis.success": "True", "Mitigation.success": "False", "Mitigation.reason": "secret_not_rotated"}
+{"id": "sre07", "mode": "agent", "trial": 3, "Diagnosis.success": "True", "Mitigation.success": "False", "Mitigation.reason": "required_deployment_not_rolled_out"}
+{"id": "sre07", "mode": "baseline", "trial": 1, "Diagnosis.success": "False", "Mitigation.success": "False", "Mitigation.reason": "stale_pod_still_serving"}
+{"id": "sre08", "mode": "agent", "trial": 1, "Diagnosis.success": "False", "Mitigation.success": "False", "Mitigation.reason": "traffic_did_not_recover"}
+{"id": "sre08", "mode": "agent", "trial": 2, "Diagnosis.success": "False", "Mitigation.success": "False", "Mitigation.reason": "traffic_did_not_recover"}
+{"id": "sre08", "mode": "agent", "trial": 3, "Diagnosis.success": "False", "Mitigation.success": "True"}

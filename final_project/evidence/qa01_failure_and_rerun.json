@@ -1,0 +1,56 @@
+[
+  {
+    "version": "early",
+    "trial": 1,
+    "answer": "UNKNOWN",
+    "passed": false,
+    "tools": []
+  },
+  {
+    "version": "early",
+    "trial": 2,
+    "answer": "UNKNOWN",
+    "passed": false,
+    "tools": []
+  },
+  {
+    "version": "early",
+    "trial": 3,
+    "answer": "r42",
+    "passed": true,
+    "tools": [
+      "list_reports",
+      "read_report"
+    ]
+  },
+  {
+    "version": "revised",
+    "trial": 1,
+    "answer": "r42",
+    "passed": true,
+    "tools": [
+      "list_reports",
+      "read_report"
+    ]
+  },
+  {
+    "version": "revised",
+    "trial": 2,
+    "answer": "r42",
+    "passed": true,
+    "tools": [
+      "list_reports",
+      "read_report"
+    ]
+  },
+  {
+    "version": "revised",
+    "trial": 3,
+    "answer": "r42",
+    "passed": true,
+    "tools": [
+      "list_reports",
+      "read_report"
+    ]
+  }
+]
