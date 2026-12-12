@@ -2,6 +2,8 @@
 
 Yuan Gao and Xinchen Zheng
 
+[Open the hosted Watchdesk demo](https://briefly-provisions-wait-bristol.trycloudflare.com/). The public page includes a scripted two-turn QA01 walkthrough and archived SREGym Lite replays. Free-form live model questions and follow-ups use the reviewer’s OpenAI API key via **API settings**.
+
 ## Contents
 
 - `oncall/` implements the agent loop, report tools and SREGym adapter. `web/` contains the browser UI and API backend.
